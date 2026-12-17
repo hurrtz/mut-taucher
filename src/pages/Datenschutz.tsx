@@ -63,7 +63,7 @@ export default function Datenschutz() {
               M.Sc. Psychologie<br />
               Zeuschelstraße 97<br />
               13127 Berlin<br /><br />
-              E-Mail: <a href="mailto:info@mut-taucher.de" className="text-primary hover:text-teal-600">info@mut-taucher.de</a><br />
+              E-Mail: <a href="mailto:psych.praxis.fricke@gmail.com" className="text-primary hover:text-teal-600">psych.praxis.fricke@gmail.com</a><br />
               Telefon: <a href="tel:+4915253432009" className="text-primary hover:text-teal-600">+49 152 53432009</a>
             </div>
 

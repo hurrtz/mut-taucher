@@ -76,7 +76,7 @@ Add these keys after the existing `'site_url'` entry:
     'smtp_port'       => 587,
     'smtp_user'       => '',
     'smtp_pass'       => '',
-    'smtp_from_email' => 'praxis@mut-taucher.de',
+    'smtp_from_email' => 'psych.praxis.fricke@gmail.com',
     'smtp_from_name'  => 'Mut-Taucher Praxis',
 ```
 

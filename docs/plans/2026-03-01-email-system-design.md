@@ -84,7 +84,7 @@ ALTER TABLE bookings ADD COLUMN online_therapy_sent TINYINT(1) DEFAULT 0;
 'smtp_port' => 587,
 'smtp_user' => 'user@example.com',
 'smtp_pass' => '...',
-'smtp_from_email' => 'praxis@mut-taucher.de',
+'smtp_from_email' => 'psych.praxis.fricke@gmail.com',
 'smtp_from_name' => 'Mut-Taucher Praxis',
 ```
 

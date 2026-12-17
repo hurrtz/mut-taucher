@@ -26,7 +26,7 @@ export function localBusinessData() {
     description: 'Professionelle Online-Psychotherapie per Video. Einzeltherapie, Gruppentherapie und kostenloses Erstgespräch.',
     url: 'https://mut-taucher.de',
     telephone: '+4915253432009',
-    email: 'info@mut-taucher.de',
+    email: 'psych.praxis.fricke@gmail.com',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Zeuschelstraße 97',
